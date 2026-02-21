@@ -1,0 +1,16 @@
+{
+  "name": "sqlserver-items-connector",
+  "config": {
+    "connector.class": "io.debezium.connector.sqlserver.SqlServerConnector",
+    "database.hostname": "sqlserver",
+    "database.port": "1433",
+    "database.user": "sa",
+    "database.password": "YourStrong!Passw0rd",
+    "database.names": "appdb",
+    "database.encrypt": "false",
+    "topic.prefix": "cdc",
+    "table.include.list": "dbo.Items",
+    "schema.history.internal.kafka.bootstrap.servers": "kafka:29092",
+    "schema.history.internal.kafka.topic": "schema-changes.appdb"
+  }
+}

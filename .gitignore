@@ -1,0 +1,53 @@
+# Build
+bin/
+obj/
+out/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+*.cache
+*.userprefs
+
+# Visual Studio
+.vs/
+*.csproj.user
+*.vbproj.user
+*.vcxproj.user
+*.vcxproj.filters
+
+# Rider
+.idea/
+*.sln.iml
+
+# NuGet
+*.nupkg
+packages/
+project.lock.json
+project.fragment.lock.json
+
+# IDE / Editor
+*.swp
+*~
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Secrets
+appsettings.*.local.json
+*.pfx
+secrets.json
+
+# Docker
+.docker/
+
+# Logs
+*.log
+logs/
